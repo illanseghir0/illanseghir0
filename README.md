@@ -28,7 +28,7 @@ I studied signal processing and applied maths before switching to AI, so I measu
 - Built an agent workflow that fixes Shopify add-to-cart issues and opens draft pull requests. Hand-written fixes went from 19 before August to none since.
 - Shipped [docs.askdialog.com](https://docs.askdialog.com) (171 pages, 3 languages) and its RAG copilot, which gained 13.8 then 9.2 points in A/B tests on 100 questions.
 
-**Founder @ TheWarehouse** · *Jan 2024 – Jun 2025*
+**Founder @ TheWarehouse** · *Jan 2024 – Jun 2025*<br/>
 A marketplace that lets Western customers buy from Asian sellers who only sell locally. I ran a team of 4 and grew monthly revenue from €5k to an average of €100k over the best three months of 2025.
 
 <br/>
